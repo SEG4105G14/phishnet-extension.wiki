@@ -17,6 +17,7 @@
 This project aims to create a browser extension that integrates with the PhishNet machine-learning model to detect malicious URLs. The extension automatically or manually scans URLs based on the user’s current browser activity. If a URL is flagged as malicious, the extension will notify the user by indicating the percentage likelihood of the URL being harmful.
 
 ![image](https://github.com/user-attachments/assets/22e07361-f651-4e04-8d87-d879ed8f3166)
+**Figure 1.0 Google’s Migrate to Manifest V3 Documentation **
 
 
 ### PROJECT OBJECTIVES
