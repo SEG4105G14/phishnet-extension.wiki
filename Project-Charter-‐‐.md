@@ -1,0 +1,74 @@
+# PROJECT CHARTER
+## SEG 4105
+
+## Table of Contents
+- [PROJECT VISION](#project-vision)
+- [PROJECT OBJECTIVES](#project-objectives)
+- [SCOPE](#scope)
+  - [In Scope](#in-scope)
+  - [Out of Scope](#out-of-scope)
+- [TEAM ROLES](#team-roles)
+- [INITIAL RISK ASSESSMENT](#initial-risk-assessment)
+- [REFERENCES](#references)
+
+## Web Extension for Malicious URL Detection (Chrome Manifest v3)
+
+### PROJECT VISION
+This project aims to create a browser extension that integrates with the PhishNet machine-learning model to detect malicious URLs. The extension automatically or manually scans URLs based on the user’s current browser activity. If a URL is flagged as malicious, the extension will notify the user by indicating the percentage likelihood of the URL being harmful.
+
+### PROJECT OBJECTIVES
+- Build a functional browser extension that interacts with PhishNet, an ML-based model for detecting malicious URLs.
+- Provide real-time feedback to users by displaying the likelihood of a URL being malicious.
+- Ensure the extension is easy to use, with an intuitive user interface for manual and automatic URL scanning modes.
+- Ensure performance by minimizing the impact on browser speed and overall user experience.
+- Comply with Chrome Manifest v3 standards for extension development and security protocols.
+- Support running on at least Chrome version 126.0.6478.253.
+
+### SCOPE
+#### In Scope:
+- Development of the Chrome extension following Manifest v3 requirements.
+- Running on Chrome version 126.0.6478.253.
+- Integration with PhishNet’s malicious URL detection model.
+- Designing the UI for user notifications and controls.
+- Conducting testing and automation for performance, accuracy, and stability.
+- Providing essential user documentation for installing and using the extension.
+- Support uses of a USA or Canadian market.
+
+#### Out of Scope:
+- Implementation for browsers other than Chrome.
+- Backward capability support.
+- Advanced user management or in-depth URL analytics.
+- Development beyond malicious URL detection (e.g., malware or virus detection).
+- Adherence to EU, OECD, Asian, Latin American, South American, or African standards.
+
+### TEAM ROLES
+- **Moreau Raymond – Testing:** In charge of testing the extension for functionality, performance, and security, ensuring the extension meets all quality standards before deployment.
+- **Hagar Ashton – Developer:** Primarily responsible for writing code, developing the core functionalities of the extension, and ensuring it works as intended with PhishNet.
+- **Sanchez Garcia Juan Pablo – Automation:** Focuses on automating key processes, including testing and deployment pipelines, to streamline project development and ensure continuous integration/delivery (CI/CD).
+- **Andreev Daniel – Product Owner:** Responsible for maintaining the vision and ensuring the product aligns with user needs. Will work closely with stakeholders to define and prioritize features for development.
+- **Sinha Arunav – Scrum Master:** Manages the Agile process, facilitating team communication, sprint planning, and resolving potential blockers during development.
+
+### INITIAL RISK ASSESSMENT
+#### Integration Issues with PhishNet:
+- **Likelihood:** Medium
+- **Impact:** High
+- **Mitigation:** Early testing is needed to see if the PhishNet API is easily developable, if it is not secure and if an alternative service is required.
+
+#### Browser Compatibility:
+- **Likelihood:** Low
+- **Impact:** Medium
+- **Mitigation:** Strict adherence to Chrome Manifest v3 guidelines and proactive testing for compatibility issues.
+
+#### Security Vulnerabilities:
+- **Likelihood:** Medium
+- **Impact:** High
+- **Mitigation:** Implement robust security protocols in both extension design and testing.
+
+#### User Privacy Concerns:
+- **Likelihood:** Medium
+- **Impact:** High
+- **Mitigation:** Clear communication in the privacy policy ensures that the extension does not collect personal user data.
+
+### REFERENCES
+- Google. (n.d.). Migrate to Manifest V3. developer.chrome.com. [https://developer.chrome.com/docs/extensions/develop/migrate](https://developer.chrome.com/docs/extensions/develop/migrate)
+- Hamou-Lhadj, A. (2024). SEG4105 - F24 - Group Project - V1. Software Project Management. University of Ottawa.
