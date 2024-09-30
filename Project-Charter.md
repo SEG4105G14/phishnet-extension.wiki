@@ -73,6 +73,47 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 - **Impact:** High
 - **Mitigation:** Clear communication in the privacy policy ensures that the extension does not collect personal user data.
 
+### Timeline/Release Plan
+#### Phase 1: Planning and Requirement Gathering
+- Analyze PhishNet's openAPI specification.
+- Design wire frames for UI portion.
+- Initial project environment for the Chrome extension development.
+- Design the extension's architecture.
+
+#### Phase 2: Basic Extension Development
+- Develop core functionalities: Connection to PhishNet's machine-learning model via API.
+- Build the browser action UI (icon, basic popup with manual scan option)
+- Initial Unit & CI/CD configuration
+
+#### Phase 3: Advanced Features and UI/UX Enhancements
+- Implement automatic scanning based on user browsing activities.
+- Enhance the notification system to display the likelihood of malicious activity in a more user-friendly manner (colored alerts, percentage indicators).
+- Refine the UI for better user experience, making the extension more intuitive and interactive.
+
+#### Phase 4: Testing, Deployment and Documentation
+- Unit test core functionality (e.g., API calls to PhishNet, URL detection).
+- Conduct performance testing to ensure minimal impact on browsing speed.
+- Automate full linting, testing and deployment of the extension.
+- Write detailed user documentation (how to use the extension, its features, and options).
+- Write developer documentation (code structure, APIs used, how to contribute).
+
+### Communication Plan
+
+### Tools & Resources
+#### Development Tools:
+- Chrome Extension API: To create the browser extension.
+- PhishNet API: For URL analysis and detection.
+- JavaScript/HTML/CSS: For core development and front-end design.
+
+#### Collaboration Platforms:
+- Jira: For tracking tasks, sprints, and bug 
+- GitHub: Version control and collaboration on codebase.
+
+#### Testing:
+- Github actions.
+- Puppeteer and Jest: For automated testing of the browser.
+- Chrome DevTools: For debugging and performance testing.
+
 ### REFERENCES
 - Google. (n.d.). Migrate to Manifest V3. developer.chrome.com. [https://developer.chrome.com/docs/extensions/develop/migrate](https://developer.chrome.com/docs/extensions/develop/migrate)
 - Hamou-Lhadj, A. (2024). SEG4105 - F24 - Group Project - V1. Software Project Management. University of Ottawa.
