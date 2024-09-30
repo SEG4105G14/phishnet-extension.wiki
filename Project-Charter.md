@@ -9,6 +9,13 @@
   - [Out of Scope](#out-of-scope)
 - [TEAM ROLES](#team-roles)
 - [INITIAL RISK ASSESSMENT](#initial-risk-assessment)
+- [TIMELINE/RELEASE PLAN](#timelinerelease-plan)
+  - [Phase 1: Planning and Requirement Gathering](#phase-1-planning-and-requirement-gathering)
+  - [Phase 2: Basic Extension Development](#phase-2-basic-extension-development)
+  - [Phase 3: Advanced Features and UI/UX Enhancements](#phase-3-advanced-features-and-uiux-enhancements)
+  - [Phase 4: Testing, Deployment and Documentation](#phase-4-testing-deployment-and-documentation)
+- [COMMUNICATION PLAN](#communication-plan)
+- [TOOLS & RESOURCES](#tools--resources)
 - [REFERENCES](#references)
 
 ## Web Extension for Malicious URL Detection (Chrome Manifest v3)
@@ -73,7 +80,7 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 - **Impact:** High
 - **Mitigation:** Clear communication in the privacy policy ensures that the extension does not collect personal user data.
 
-### Timeline/Release Plan
+### TIMELINE/RELEASE PLAN
 #### Phase 1: Planning and Requirement Gathering
 - Analyze PhishNet's openAPI specification.
 - Design wire frames for UI portion.
@@ -97,9 +104,9 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 - Write detailed user documentation (how to use the extension, its features, and options).
 - Write developer documentation (code structure, APIs used, how to contribute).
 
-### Communication Plan
+### COMMUNICATION PLAN
 
-### Tools & Resources
+### TOOLS & RESOURCES
 #### Development Tools:
 - Chrome Extension API: To create the browser extension.
 - PhishNet API: For URL analysis and detection.
