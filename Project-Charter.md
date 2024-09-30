@@ -108,18 +108,18 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 
 ### TOOLS & RESOURCES
 #### Development Tools:
-- Chrome Extension API: To create the browser extension.
-- PhishNet API: For URL analysis and detection.
-- JavaScript/HTML/CSS: For core development and front-end design.
+- **Chrome Extension API:** To create the browser extension.
+- **PhishNet API:** For URL analysis and detection.
+- **JavaScript/HTML/CSS:** For core development and front-end design.
 
 #### Collaboration Platforms:
-- Jira: For tracking tasks, sprints, and bug 
-- GitHub: Version control and collaboration on codebase.
+- **Jira:** For tracking tasks, sprints, and bug 
+- **GitHub:** Version control and collaboration on codebase.
 
 #### Testing:
-- Github actions.
-- Puppeteer and Jest: For automated testing of the browser.
-- Chrome DevTools: For debugging and performance testing.
+- **Github actions.**
+- **Puppeteer and Jest:** For automated testing of the browser.
+- **Chrome DevTools:** For debugging and performance testing.
 
 ### REFERENCES
 - Google. (n.d.). Migrate to Manifest V3. developer.chrome.com. [https://developer.chrome.com/docs/extensions/develop/migrate](https://developer.chrome.com/docs/extensions/develop/migrate)
