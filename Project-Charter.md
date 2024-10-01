@@ -15,6 +15,7 @@
   - [Phase 3: Advanced Features and UI/UX Enhancements](#phase-3-advanced-features-and-uiux-enhancements)
   - [Phase 4: Testing, Deployment and Documentation](#phase-4-testing-deployment-and-documentation)
 - [COMMUNICATION PLAN](#communication-plan)
+  - [Internal Team Communication](#internal-team-communication) 
 - [TOOLS & RESOURCES](#tools--resources)
 - [REFERENCES](#references)
 
@@ -105,6 +106,11 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 - Write developer documentation (code structure, APIs used, how to contribute).
 
 ### COMMUNICATION PLAN
+The team will use the following channels and frequency for effective communication throughout the project lifecycle:
+
+#### Internal Team Communication:
+- **Frequent Standups:** 15-minute meetings held on Wednesdays and Fridays in-person during lab/tutorial sessions or on Discord to discuss progress, address roadblocks, and set goals.
+- **Sprint Planning and Review Meetings:** Held weekly on Discord to review backlog items, plan upcoming sprints, and reflect on sprint outcomes.
 
 ### TOOLS & RESOURCES
 #### Development Tools:
@@ -115,6 +121,7 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 #### Collaboration Platforms:
 - **Jira:** For tracking tasks, sprints, and bug 
 - **GitHub:** Version control and collaboration on codebase.
+- **Discord:** For meetings, file sharing, and standups.
 
 #### Testing:
 - **Github actions.**
