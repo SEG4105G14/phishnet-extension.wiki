@@ -54,9 +54,9 @@ __Figure 1.0 Google’s Migrate to Manifest V3 Documentation __
 - Adherence to EU, OECD, Asian, Latin American, South American, or African standards.
 
 ### TEAM ROLES
-- **Moreau Raymond – Testing:** In charge of testing the extension for functionality, performance, and security, ensuring the extension meets all quality standards before deployment.
+- **Moreau Raymond – Developer:** Focuses on testing the extension for functionality, performance, and security, ensuring the extension meets all quality standards before deployment.
 - **Hagar Ashton – Developer:** Primarily responsible for writing code, developing the core functionalities of the extension, and ensuring it works as intended with PhishNet.
-- **Sanchez Garcia Juan Pablo – Automation:** Focuses on automating key processes, including testing and deployment pipelines, to streamline project development and ensure continuous integration/delivery (CI/CD).
+- **Sanchez Garcia Juan Pablo – Developer:** Focuses on automating key processes, including testing and deployment pipelines, to streamline project development and ensure continuous integration/delivery (CI/CD).
 - **Andreev Daniel – Product Owner:** Responsible for maintaining the vision and ensuring the product aligns with user needs. Will work closely with stakeholders to define and prioritize features for development.
 - **Sinha Arunav – Scrum Master:** Manages the Agile process, facilitating team communication, sprint planning, and resolving potential blockers during development.
 
