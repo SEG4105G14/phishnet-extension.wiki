@@ -1,4 +1,4 @@
-# Sprint Plan for PhishNet Extension Sprint 1 (Oct 21 – Oct 25)
+# Sprint Plan for Sprint 1 (Oct 21 – Oct 25)
 
 ## Sprint Goal:
 Complete foundational tasks required for environment setup, project configurations, and initial UI/architecture design.
@@ -18,9 +18,9 @@ Complete foundational tasks required for environment setup, project configuratio
 | **UI Wireframe (SEG-3)**               | 3               | Hagar Ashton                      | Wireframes for main UI components completed, shared, and feedback incorporated        |
 | 1. Design wireframe for popup          | 2               | Hagar Ashton                      |                                                                                       |
 | 2. Design wireframe for notifications  | 1               | Hagar Ashton                      |                                                                                       |
-| **Designing Architecture (SEG-29)**    | 4               | Sanchez Garcia Juan Pablo          | Extension structure and architecture diagram created and reviewed                     |
+| **Designing Architecture (SEG-29)**    | 4               | Sanchez Garcia Juan Pablo and Andreev Daniel | Extension structure and architecture diagram created and reviewed                     |
 | 1. Define extension structure          | 2               | Sanchez Garcia Juan Pablo          |                                                                                       |
-| 2. Create architecture diagram         | 2               | Sanchez Garcia Juan Pablo          |                                                                                       |
+| 2. Create architecture diagram         | 2               | Andreev Daniel                    |                                                                                       |
 | **Investigate Swagger API (SEG-9)**    | 2               | Hagar Ashton                      | API documentation reviewed, relevant endpoints documented, and limitations identified |
 | 1. Review API documentation            | 1               | Hagar Ashton                      |                                                                                       |
 | 2. Identify relevant endpoints         | 1               | Hagar Ashton                      |                                                                                       |
