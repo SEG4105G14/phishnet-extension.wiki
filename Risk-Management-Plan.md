@@ -81,9 +81,37 @@ Each risk is assigned to a team member for ongoing monitoring and mitigation act
 
 ## Dependencies and Triggers
 Identified dependencies between tasks and associated triggers:
-- **PhishNet API Changes**: A trigger requiring re-evaluation of API compatibility.
-- **Chrome Version Updates**: Monitor Chrome updates for any compatibility changes affecting Manifest V3.
-- **Academic Calendar**: Monitor academic deadlines and exam schedules to adjust project timelines accordingly.
+
+- **PhishNet API Changes:**
+  - **Description:** Any changes or updates to the PhishNet API could impact the extension's functionality.
+  - **Trigger:** A trigger requiring re-evaluation of API compatibility.
+  - **Action:** Regularly monitor PhishNet API updates and perform integration tests to ensure continued compatibility.
+
+- **Chrome Version Updates:**
+  - **Description:** Updates to the Chrome browser could affect the extension's compliance with Manifest V3.
+  - **Trigger:** Monitor Chrome updates for any compatibility changes affecting Manifest V3.
+  - **Action:** Conduct thorough testing on new Chrome versions to ensure the extension remains compliant and functional.
+
+- **Academic Calendar:**
+  - **Description:** Academic deadlines and exam schedules could impact team members' availability and project timelines.
+  - **Trigger:** Monitor academic deadlines and exam schedules to adjust project timelines accordingly.
+  - **Action:** Develop a detailed project timeline with buffer periods for critical tasks. Regularly review progress in stand-up meetings and adjust timelines as necessary.
+
+- **User Privacy Compliance:**
+  - **Description:** Ensuring that user privacy is maintained and no personal data is stored by the extension.
+  - **Trigger:** Implement privacy protocols and provide clear communication to users.
+  - **Action:** 
+    - Ensure that the extension does not store any personal user data.
+    - Provide a disclaimer informing users that their URL requests are submitted to the PhishNet API for analysis.
+    - Include a link to PhishNet's privacy policy and disclaimers, advising users to read and understand them.
+
+### Disclaimer
+- **User Data Submission:**
+  - **Description:** The extension submits URLs to the PhishNet API for analysis to detect malicious activity.
+  - **Action:** Display a disclaimer within the extension's UI, informing users that their URL requests are submitted to the PhishNet API.
+  - **Privacy Policy:** Include a link to PhishNet's privacy policy and disclaimers, advising users to read and understand them before using the extension.
+
+By addressing these dependencies and triggers, we ensure that the project remains on track, compliant with user privacy standards, and adaptable to any changes in external factors.
 
 ## Resolution Criteria
 Each risk is considered "resolved" when:
@@ -117,5 +145,6 @@ This Risk Management Plan will undergo a structured review and approval process 
    - **Action:** The Scrum Master will facilitate regular reviews of the risk management plan during sprint retrospectives, ensuring that it remains current and effective.
 
 By involving key team members in the review and approval process, we ensure that the Risk Management Plan is comprehensive, technically sound, and aligned with the product vision and stakeholder expectations.
+
 
 ---
