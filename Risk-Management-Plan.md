@@ -39,9 +39,13 @@ This section outlines the key risks associated with the project and categorizes 
 Below is further details and breakdown of teh risks listed about and summerized into the main categories.
 
 - **Integration Issues**: May arise from limitations in PhishNet API’s documentation or changes in API policies.
+   - **Issues affected:** 
 - **Browser Compatibility**: Related to compliance with Chrome’s Manifest V3 guidelines, which could affect performance.
+   - **Issues affected:** 
 - **Security Vulnerabilities**: Result from potential vulnerabilities in the extension’s design.
+   - **Issues affected:** 
 - **User Privacy Concerns**: Due to the nature of analyzing URLs, there may be user privacy apprehensions.
+   - **Issues affected:** 
 
 ## Effort Estimates
 Mitigation strategies will include specific time allocations:
