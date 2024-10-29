@@ -117,4 +117,5 @@ This Risk Management Plan will undergo a structured review and approval process 
    - **Action:** The Scrum Master will facilitate regular reviews of the risk management plan during sprint retrospectives, ensuring that it remains current and effective.
 
 By involving key team members in the review and approval process, we ensure that the Risk Management Plan is comprehensive, technically sound, and aligned with the product vision and stakeholder expectations.
+
 ---
