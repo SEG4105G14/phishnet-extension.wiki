@@ -5,4 +5,4 @@
 - [PhishNet Extension UI Plans and High level process Architecture](./PhishNet-Extension-UI-Plans-and-High-level-process-Architecture)
 - [Project Charter](./Project-Charter)
 - [Risk Management Plan](./Risk-Management-Plan)
-- [Page 4](./Page-4)
+- [Sprint Plan for Sprint 1](./Sprint-Plan-for-Sprint-1)
