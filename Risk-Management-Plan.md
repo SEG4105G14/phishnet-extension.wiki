@@ -119,6 +119,7 @@ Each risk is considered "resolved" when:
 - Browser compatibility tests yield no issues.
 - Security vulnerabilities are remediated, and no high-risk issues remain.
 - Privacy policies are clear, and no user data is collected without consent.
+- A disclaimer page is created and accessible, informing users about any data sharing and storage practices, including links to PhishNet's privacy policy and disclaimers.
 - Project timelines are met without significant delays due to academic commitments.
 
 ## Review and Approval
