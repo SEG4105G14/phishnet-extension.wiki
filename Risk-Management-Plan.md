@@ -8,35 +8,30 @@ This section outlines the key risks associated with the project and categorizes 
 1. **Integration Issues with PhishNet API**
    - **ID:** 1
    - **Description:** Difficulty in integrating PhishNet for real-time URL analysis. As the extension is not wholly owned by us, we are dependent on its integration capabilities and also inherit the risks associated with the 3rd party.
-   - **Impact:** High
    - **Likelihood:** Medium
    - **Mitigation:** Conduct early integration tests with the PhishNet API to verify compatibility and functionality. Prepare an alternative API plan if issues arise. Plan includes alternative hosts for malicious URL check.
 
 2. **Browser Compatibility and Manifest V3 Compliance**
    - **ID:** 2
    - **Description:** Ensuring full compatibility with Chrome's Manifest V3.
-   - **Impact:** Medium
    - **Likelihood:** Low
    - **Mitigation:** Strict adherence to Manifest V3 documentation. Conduct thorough testing on Chrome versions 126.0.6478.253 and above.
 
 3. **Security Vulnerabilities**
    - **ID:** 3
    - **Description:** Potential security loopholes within the extension that could expose users to risks.
-   - **Impact:** High
    - **Likelihood:** Medium
    - **Mitigation:** Implement strict security protocols, including code reviews and penetration testing.
 
 4. **User Privacy Concerns**
    - **ID:** 4
    - **Description:** Risk of collecting or exposing sensitive user information.
-   - **Impact:** High
    - **Likelihood:** Medium
    - **Mitigation:** Clearly outline privacy protocols in the extension’s documentation and ensure no personal data is collected.
 
 5. **Timeline Management and Deadlines**
    - **ID:** 5
    - **Description:** Risk of team members missing deadlines due to other academic commitments such as exams and projects.
-   - **Impact:** High
    - **Likelihood:** Medium
    - **Mitigation:** Develop a detailed project timeline with buffer periods for critical tasks. Regularly review progress in stand-up meetings and adjust timelines as necessary. Encourage open communication about potential conflicts.
 
@@ -45,14 +40,19 @@ Below is further details and breakdown of the risks listed above and summarized 
 
 - **Integration Issues**: May arise from limitations in PhishNet API’s documentation or changes in API policies.
    - **Issues affected:** Core functionality, user experience
+   - **Impact:** High
 - **Browser Compatibility**: Related to compliance with Chrome’s Manifest V3 guidelines, which could affect performance.
    - **Issues affected:** Performance, user experience
+   - **Impact:** Medium
 - **Security Vulnerabilities**: Result from potential vulnerabilities in the extension’s design.
    - **Issues affected:** User safety, data integrity
+   - **Impact:** High
 - **User Privacy Concerns**: Due to the nature of analyzing URLs, there may be user privacy apprehensions.
    - **Issues affected:** User trust, legal compliance
+   - **Impact:** High
 - **Timeline Management and Deadlines**: Risk of team members missing deadlines due to other academic commitments.
    - **Issues affected:** Project timeline, resource allocation
+   - **Impact:** High   
 
 ## Effort Estimates
 Mitigation strategies will include specific time allocations:
@@ -111,7 +111,7 @@ Identified dependencies between tasks and associated triggers:
   - **Action:** Display a disclaimer within the extension's UI, informing users that their URL requests are submitted to the PhishNet API.
   - **Privacy Policy:** Include a link to PhishNet's privacy policy and disclaimers, advising users to read and understand them before using the extension.
 
-By addressing these dependencies and triggers, we ensure that the project remains on track, compliant with user privacy standards, and adaptable to any changes in external factors.
+Addressing these dependencies and triggers ensures that the project remains on track, compliant with user privacy standards, and adaptable to any changes in external factors.
 
 ## Resolution Criteria
 Each risk is considered "resolved" when:
