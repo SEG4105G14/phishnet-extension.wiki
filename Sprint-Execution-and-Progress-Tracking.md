@@ -35,7 +35,7 @@ Tasks are managed in JIRA with statuses "To Do," "In Progress," and "Done," upda
 Tasks are estimated in story points, see table above, with each story having a total point count to guide the team.
 
 ## Burndown Chart
-TODO
+![](https://ibb.co/fHqk4KL)
 
 ## Stand-Up Summaries
 
