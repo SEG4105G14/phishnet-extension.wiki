@@ -1,4 +1,4 @@
-# Sprint Execution and Progress Tracking
+# Sprint Execution and Progress Tracking - Sprint 3
 
 ## Sprint Goal
 Enhance the PhishNet extension's user interface, implement a robust notification system, and ensure high-quality standards through comprehensive testing and linting.
@@ -35,7 +35,7 @@ Tasks are managed in JIRA with statuses "To Do," "In Progress," and "Done," upda
 Tasks are estimated in story points, see table above, with each story having a total point count to guide the team.
 
 ## Burndown Chart
-![](https://ibb.co/fHqk4KL)
+![Sprint 3 Burndown Chart](https://ibb.co/fHqk4KL)
 
 ## Stand-Up Summaries
 
