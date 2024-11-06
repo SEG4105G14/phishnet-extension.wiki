@@ -37,7 +37,7 @@ Tasks are estimated in story points, see table above, with each story having a t
 ## Burndown Chart
 TODO
 
-## Daily Stand-Up Summaries
+## Stand-Up Summaries
 
 ### Day 2
 - **Moreau Raymond**: Began testing non-intrusiveness of notifications; encountered minor UI inconsistencies. Plan: Debug with Hagar Ashton.
