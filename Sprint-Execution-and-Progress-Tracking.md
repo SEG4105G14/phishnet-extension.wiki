@@ -61,10 +61,10 @@ TODO
 - **Linting**: Validated by Sanchez Garcia Juan Pablo through pre-commit hook testing.
 
 ## Sprint Review and Retrospective Preparation
-- **Completed Tasks**: Showcase progress with screenshots and a demo during the sprint review.
-- **Outstanding Work**: Identify any remaining tasks and discuss mitigation.
-- **Lessons Learned**: Evaluate task estimation accuracy, communication efficiency, and areas for improvement.
-- **Improvement Plan**: Propose strategies for better dependency management and proactive problem-solving.
+- **Completed Tasks**: All tasks were completed (SEG-20, SEG-5, SEG-6, SEG-22, SEG-19).
+- **Outstanding Work**: No remaining tasks.
+- **Lessons Learned**: Important to re-evaluate task estimations.
+- **Improvement Plan**: Adjust story points after stand-up if needed.
 
 ## Stakeholder Feedback and Approval
 - **Review Plan**: Conduct a demo for Daniel Andreev and other stakeholders.
