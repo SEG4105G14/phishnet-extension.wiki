@@ -32,10 +32,10 @@ Enhance the PhishNet extension's user interface, implement a robust notification
 Tasks are managed in JIRA with statuses "To Do," "In Progress," and "Done," updated daily to reflect real-time progress.
 
 ## Effort Estimates
-Tasks are estimated in story points, with each story having a total point count to guide the team.
+Tasks are estimated in story points, see table above, with each story having a total point count to guide the team.
 
 ## Burndown Chart
-A burndown chart visualizes task completion and remaining effort, reviewed daily to identify potential issues.
+TODO
 
 ## Daily Stand-Up Summaries
 
