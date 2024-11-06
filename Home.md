@@ -6,3 +6,4 @@
 - [Project Charter](./Project-Charter)
 - [Risk Management Plan](./Risk-Management-Plan)
 - [Sprint Plan for Sprint 1](./Sprint-Plan-for-Sprint-1)
+- [Sprint Execution and Progress Tracking](./Sprint-Execution-and-Progress-Tracking)
