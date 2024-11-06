@@ -35,7 +35,7 @@ Tasks are managed in JIRA with statuses "To Do," "In Progress," and "Done," upda
 Tasks are estimated in story points, see table above, with each story having a total point count to guide the team.
 
 ## Burndown Chart
-![Sprint 3 Burndown Chart](https://ibb.co/fHqk4KL)
+![Sprint 3 Burndown Chart](https://github.com/SEG4105G14/phishnet-extension/blob/main/Sprint_Burndown_3.png)
 
 ## Stand-Up Summaries
 
